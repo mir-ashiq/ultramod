@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/mertkayacs/ultramod/compare/v1.1.0...v1.1.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* **claims:** skip package manager option values when classifying commands ([#69](https://github.com/mertkayacs/ultramod/issues/69)) ([24ba23b](https://github.com/mertkayacs/ultramod/commit/24ba23bfca0139186d37a1056823f2a489b10766))
+
 ## [1.1.0](https://github.com/mertkayacs/ultramod/compare/v1.0.13...v1.1.0) (2026-12-13)
 
 
